@@ -1,0 +1,31 @@
+{
+  "metadata" : {
+    "name" : "Trial job - Batch",
+    "description" : "Trial job and run created for the pipeline: Batch",
+    "asset_id" : "d0475309-7c66-4f3f-858f-aefcc6928fcb",
+    "owner_id" : "1000331003",
+    "version" : 0
+  },
+  "entity" : {
+    "job" : {
+      "asset_ref" : "e51e00e3-1ec8-4d9f-8f32-ec1b016679ee",
+      "schedule_id" : "",
+      "project_name" : "deploy_test_drew",
+      "configuration" : {
+        "version" : "e51e00e3-1ec8-4d9f-8f32-ec1b016679ee-0",
+        "env_type" : "",
+        "sub_type" : "oflow_trial_run",
+        "env_variables" : [ ]
+      },
+      "last_run_time" : "deprecated field",
+      "asset_ref_type" : "orchestration_flow",
+      "last_run_status" : "deprecated field",
+      "last_run_initiator" : "deprecated field",
+      "schedule_creator_id" : "",
+      "enable_notifications" : true,
+      "future_scheduled_runs" : [ ],
+      "last_run_status_timestamp" : 0,
+      "flow_name" : "Batch"
+    }
+  }
+}

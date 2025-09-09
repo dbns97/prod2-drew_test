@@ -1,0 +1,32 @@
+{
+  "metadata" : {
+    "name" : "Extract.DataStage job",
+    "asset_id" : "b078d391-b7f6-421c-9a38-5d2000578693",
+    "owner_id" : "1000331003",
+    "version" : 0
+  },
+  "entity" : {
+    "job" : {
+      "asset_ref" : "2f7e7e65-5819-48d5-8c05-16c89b857ed4",
+      "schedule_id" : "",
+      "project_name" : "deploy_test_drew",
+      "configuration" : {
+        "env_type" : "",
+        "flow_limits" : {
+          "warn_limit" : 100
+        },
+        "env_variables" : [ ],
+        "runPriorityQueue" : "Medium"
+      },
+      "last_run_time" : "deprecated field",
+      "asset_ref_type" : "data_intg_flow",
+      "last_run_status" : "deprecated field",
+      "last_run_initiator" : "deprecated field",
+      "schedule_creator_id" : "",
+      "enable_notifications" : true,
+      "future_scheduled_runs" : [ ],
+      "last_run_status_timestamp" : 0,
+      "flow_name" : "Extract"
+    }
+  }
+}

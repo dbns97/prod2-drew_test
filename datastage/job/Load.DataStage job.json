@@ -1,0 +1,36 @@
+{
+  "metadata" : {
+    "name" : "Load.DataStage job",
+    "asset_id" : "fd65de50-42b5-40d9-8050-7f6d1d3a73ee",
+    "owner_id" : "1000331003",
+    "version" : 0
+  },
+  "entity" : {
+    "job" : {
+      "asset_ref" : "3941ea4c-0b57-44dc-815e-6b6bdc93dd25",
+      "schedule_id" : "",
+      "project_name" : "deploy_test_drew",
+      "configuration" : {
+        "env_type" : "",
+        "flow_limits" : {
+          "warn_limit" : 100
+        },
+        "env_variables" : [ ],
+        "runPriorityQueue" : "Medium"
+      },
+      "last_run_time" : "deprecated field",
+      "asset_ref_type" : "data_intg_flow",
+      "parameter_sets" : [ {
+        "ref" : "e0989618-17a7-4e93-bacb-f90aee7c7584",
+        "name" : "pGlobal"
+      } ],
+      "last_run_status" : "deprecated field",
+      "last_run_initiator" : "deprecated field",
+      "schedule_creator_id" : "",
+      "enable_notifications" : true,
+      "future_scheduled_runs" : [ ],
+      "last_run_status_timestamp" : 0,
+      "flow_name" : "Load"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "project" : "deploy_test_drew",
+  "projectId" : "248e2c14-0317-4c23-9cef-9bc76f151bc3",
+  "created_by" : "drew",
+  "created_at" : null,
+  "environment" : "cp4d",
+  "services_info" : [ {
+    "name" : "ds-canvas",
+    "version" : "520.0.16"
+  }, {
+    "name" : "ds-cas-lite",
+    "version" : "520.0.3"
+  }, {
+    "name" : "ds-codegen",
+    "version" : "520.0.16"
+  }, {
+    "name" : "ds-flow-runtime",
+    "version" : "520.0.3"
+  }, {
+    "name" : "ds-flows",
+    "version" : "520.0.16"
+  }, {
+    "name" : "ds-migration",
+    "version" : "520.0.3"
+  }, {
+    "name" : "ds-px-runtime",
+    "version" : "520.0.17"
+  }, {
+    "name" : "DSAssets",
+    "version" : "520.0.6"
+  }, {
+    "name" : "qs-ruleset",
+    "version" : "520.0.3"
+  } ],
+  "assets" : [ {
+    "name" : "248e2c14-0317-4c23-9cef-9bc76f151bc3-DataStage_settings",
+    "type" : "data_intg_project_settings"
+  }, {
+    "name" : "Transform.DataStage job",
+    "type" : "job"
+  }, {
+    "name" : "Extract",
+    "type" : "px_executables",
+    "location" : "Extract"
+  }, {
+    "name" : "Batch",
+    "type" : "orchestration_flow"
+  }, {
+    "name" : "Transform",
+    "type" : "data_intg_flow"
+  }, {
+    "name" : "Load",
+    "type" : "px_executables",
+    "location" : "Load"
+  }, {
+    "name" : "Extract",
+    "type" : "data_intg_flow"
+  }, {
+    "name" : "Trial job - Batch",
+    "type" : "job"
+  }, {
+    "name" : "Batch.Pipeline Job",
+    "type" : "job"
+  }, {
+    "name" : "Load.DataStage job",
+    "type" : "job"
+  }, {
+    "name" : "Extract.DataStage job",
+    "type" : "job"
+  }, {
+    "name" : "Load",
+    "type" : "data_intg_flow"
+  }, {
+    "name" : "pGlobal",
+    "type" : "parameter_set"
+  }, {
+    "name" : "Transform",
+    "type" : "px_executables",
+    "location" : "Transform"
+  } ],
+  "flow_job_mapping" : [ ]
+}
